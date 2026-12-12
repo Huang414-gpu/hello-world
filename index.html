@@ -1,1 +1,61 @@
-<h1>你好，GitHub！这是我的第一个网页</h1>
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Huang414-gpu 的个人主页</title>
+  <style>
+    /* CSS 部分：负责把网页变好看 */
+    body {
+      background-color: #0f172a; /* 深蓝色科技感背景 */
+      color: white;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background-color: #1e293b;
+      padding: 40px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+    button {
+      background-color: #38bdf8;
+      color: #0f172a;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background-color: #7dd3fc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HTML 部分：负责网页的内容骨架 -->
+  <div class="card">
+    <h1>你好，我是 Huang414-gpu</h1>
+    <p>这是我用代码亲手搭建的第一个线上空间。</p>
+    <button onclick="sayHello()">点我测试互动</button>
+    <p id="message" style="color: #38bdf8; margin-top: 15px;"></p>
+  </div>
+
+  <!-- JavaScript 部分：负责让网页动起来 -->
+  <script>
+    let count = 0;
+    function sayHello() {
+      count = count + 1;
+      document.getElementById("message").innerText = "🎉 互动成功！你已经点击了 " + count + " 次按钮";
+    }
+  </script>
+
+</body>
+</html>
